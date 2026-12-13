@@ -1,4 +1,4 @@
-**English** | [Русский](README_RU.md) | [Azərbaycan dili](README_AZ.md)
+**English** · [Русский](README_RU.md) · [Azərbaycan](README_AZ.md)
 
 <div align="center">
 

@@ -1,3 +1,5 @@
+[English](README_EN.md) | **Русский** | [Azərbaycan dili](README_AZ.md)
+
 <div align="center">
 
 # 📊 DAT to Excel Converter

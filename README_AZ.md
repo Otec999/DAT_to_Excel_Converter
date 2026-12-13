@@ -1,3 +1,5 @@
+<img src="./assets/banner.svg" width="100%" alt="DAT to Excel">
+
 [English](README_EN.md) · [Русский](README_RU.md) · **Azərbaycan**
 
 <div align="center">
